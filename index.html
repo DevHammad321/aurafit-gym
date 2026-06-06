@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA Fitness | Premium Gym & Training Club</title>
+    <meta name="description" content="Experience high-performance coaching and state-of-the-art facilities at AURA Fitness. Explore custom training programs, book sessions, and connect.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background glowing effects -->
+    <div class="bg-glow-orb orb-1"></div>
+    <div class="bg-glow-orb orb-2"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                AURA<span>FIT</span><span class="logo-dot"></span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+                    <li><a href="#exercises" class="nav-link" id="nav-exercises">Exercises</a></li>
+                    <li><a href="#booking" class="nav-link" id="nav-booking">Book Class</a></li>
+                    <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#booking" class="btn-cta">
+                <span>Join Now</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+            <div class="hero-content">
+                <div class="hero-badge">Evolutionize Your Body</div>
+                <h1>Push Your Limits,<br>Unleash Your <span>Aura</span></h1>
+                <p>Welcome to AURA Fitness, where cutting-edge equipment meets elite professional coaching. Start your journey, track your workouts, and design a lifestyle of pure strength.</p>
+                
+                <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                    <a href="#booking" class="btn-cta">
+                        <span>Book A Session</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    </a>
+                    <a href="#exercises" class="btn-secondary">
+                        <span>Explore Exercises</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>12+</h3>
+                        <p>Elite Trainers</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>150+</h3>
+                        <p>Unique Exercises</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>2,500+</h3>
+                        <p>Active Members</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="hero-graphic">
+                    <div class="hero-graphic-info">
+                        <div class="hero-badge">Trainer Showcase</div>
+                        <h3 class="hero-graphic-title">Coach Alex Mercer</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Strength & High Intensity Conditioning Specialist with 8+ years of coaching championship-level athletes.</p>
+                        <a href="#booking" class="btn-cta" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Book Session</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exercises Section -->
+        <section id="exercises">
+            <div class="section-header">
+                <h2>Explore <span>Exercises</span></h2>
+                <p>Unlock our digital exercise encyclopedia. Filter by targeted muscle group or search directly to discover form tips and execution guidelines.</p>
+            </div>
+
+            <!-- Search & Filters -->
+            <div class="search-filter-bar">
+                <div class="search-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" id="exercise-search" placeholder="Search exercises (e.g. Squat, Bench Press)...">
+                </div>
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all">All Muscle Groups</button>
+                    <button class="filter-btn" data-filter="chest">Chest</button>
+                    <button class="filter-btn" data-filter="back">Back</button>
+                    <button class="filter-btn" data-filter="legs">Legs</button>
+                    <button class="filter-btn" data-filter="core">Core</button>
+                    <button class="filter-btn" data-filter="cardio">Cardio</button>
+                </div>
+            </div>
+
+            <!-- Exercises Cards Container -->
+            <div class="exercises-grid" id="exercises-container">
+                <!-- Rendered dynamically by app.js -->
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking">
+            <div class="section-header">
+                <h2>Book A <span>Session</span></h2>
+                <p>Schedule one-on-one training or join a high-energy group fitness class. Your path to excellence starts with booking a time slot below.</p>
+            </div>
+
+            <div class="booking-container">
+                <!-- Booking Form -->
+                <div class="glass-card booking-form-wrapper">
+                    <h3 style="font-family: var(--font-header); font-size: 1.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-glass); padding-bottom: 0.75rem;">Session Details</h3>
+                    <form class="booking-form" id="booking-form">
+                        <div class="form-group">
+                            <label for="booking-name">Full Name</label>
+                            <input type="text" id="booking-name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-service">Session / Trainer</label>
+                            <select id="booking-service" required>
+                                <option value="" disabled selected>Select a training option</option>
+                                <option value="Alex Mercer (Strength)">Alex Mercer (Strength & Power)</option>
+                                <option value="Sarah Jenkins (Yoga & Flexibility)">Sarah Jenkins (Yoga & Mobility)</option>
+                                <option value="Marcus Diaz (Cardio HIIT)">Marcus Diaz (Cardio HIIT)</option>
+                                <option value="Elite Spin Class">Elite Indoor Cycling (Group Class)</option>
+                                <option value="Powerlifting Basics">Powerlifting Technique (Workshop)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-date">Select Date</label>
+                            <input type="date" id="booking-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-time">Select Time Slot</label>
+                            <select id="booking-time" required>
+                                <option value="" disabled selected>Choose a convenient time</option>
+                                <option value="07:00 AM - 08:30 AM">07:00 AM - 08:30 AM (Morning Grind)</option>
+                                <option value="09:00 AM - 10:30 AM">09:00 AM - 10:30 AM (Mid-Morning Session)</option>
+                                <option value="12:00 PM - 01:30 PM">12:00 PM - 01:30 PM (Lunch Break HIIT)</option>
+                                <option value="04:00 PM - 05:30 PM">04:00 PM - 05:30 PM (After-Hours Charge)</option>
+                                <option value="06:00 PM - 07:30 PM">06:00 PM - 07:30 PM (Sunset Power Hour)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-cta" style="width: 100%; justify-content: center; margin-top: 1rem;">
+                            <span>Confirm Session Booking</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Booking Dashboard -->
+                <div class="glass-card booking-dashboard">
+                    <div class="dashboard-title">
+                        <h3>My Scheduled Sessions</h3>
+                        <span id="booking-count">0 Sessions</span>
+                    </div>
+                    <div class="bookings-list" id="bookings-list">
+                        <!-- Dynamic items or empty state -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="section-header">
+                <h2>Find & <span>Contact Us</span></h2>
+                <p>Have questions about plans, amenities, or corporate rates? Send us a message or visit our state-of-the-art facility today.</p>
+            </div>
+
+            <div class="contact-container">
+                <!-- Location details & interactive mockup map -->
+                <div class="contact-info-grid">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Gym Location Address</h4>
+                            <p>1200 Evolution Parkway, Suite 500<br>Metropolis City, NY 10001</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone & Direct Support</h4>
+                            <p>+1 (555) 769-3865<br>support@aurafit.club</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Operating Hours</h4>
+                            <p>Monday - Friday: 05:00 AM - 11:00 PM<br>Saturday - Sunday: 07:00 AM - 09:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="mock-map">
+                        <div class="map-lines"></div>
+                        <div class="map-pin">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span class="map-pulse"></span>
+                        </div>
+                        <div style="position: absolute; bottom: 1rem; left: 1rem; background: rgba(0,0,0,0.8); padding: 0.35rem 0.75rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; border: 1px solid var(--border-glass); z-index: 3;">
+                            AURA HQ - Metropolis
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Card -->
+                <div class="glass-card contact-form-wrapper">
+                    <h3 style="font-family: var(--font-header); font-size: 1.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-glass); padding-bottom: 0.75rem;">Send Message</h3>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" placeholder="E.g. James C." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" placeholder="E.g. james@gmail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message Details</label>
+                            <textarea id="contact-message" placeholder="Ask us about workouts, schedules, or gym tours..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-cta" style="width: 100%; justify-content: center; margin-top: 1rem;">
+                            <span>Submit Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Toast container for client notifications -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 <span>AURA Fitness Club</span>. All rights reserved. Precision engineered health.</p>
+    </footer>
+
+    <!-- Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
